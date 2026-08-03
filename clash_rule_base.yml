@@ -34,8 +34,8 @@ dns:
     - 119.29.29.29
     - 114.114.114.114
   proxy-server-nameserver:
-    - "https://1.1.1.1/dns-query#DIRECT"
-    - "https://8.8.8.8/dns-query#DIRECT"
+    - "https://cn.ali-oss.cn:44443/dns-query/6dafe708-d9d6-48cc-a768-e6ed3018a9ec"
+    - "https://hk.ali-oss.cn:44443/dns-query/6dafe708-d9d6-48cc-a768-e6ed3018a9ec"
   nameserver:
     - 223.5.5.5
     - 119.29.29.29
