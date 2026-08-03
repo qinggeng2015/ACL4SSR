@@ -28,32 +28,16 @@ dns:
   enhanced-mode: fake-ip
   fake-ip-range: 198.18.0.1/16
   use-hosts: true
-  respect-rules: true
+  respect-rules: false
   default-nameserver:
-    - 223.5.5.5
-    - 119.29.29.29
-    - 114.114.114.114
+    - "https://223.5.5.5/dns-query"
+    - "https://1.12.12.12/dns-query"
   proxy-server-nameserver:
     - "https://cn.ali-oss.cn:44443/dns-query/6dafe708-d9d6-48cc-a768-e6ed3018a9ec"
     - "https://hk.ali-oss.cn:44443/dns-query/6dafe708-d9d6-48cc-a768-e6ed3018a9ec"
   nameserver:
-    - 223.5.5.5
-    - 119.29.29.29
-    - 114.114.114.114
-  fallback:
-    - "https://1.1.1.1/dns-query#DIRECT"
-    - "https://8.8.8.8/dns-query#DIRECT"
-  fallback-filter:
-    geoip: true
-    geoip-code: CN
-    geosite:
-      - gfw
-    ipcidr:
-      - 240.0.0.0/4
-    domain:
-      - "+.google.com"
-      - "+.facebook.com"
-      - "+.youtube.com"
+    - "https://223.5.5.5/dns-query"
+    - "https://1.12.12.12/dns-query"
   fake-ip-filter:
     - "*.lan"
     - "*.localdomain"
