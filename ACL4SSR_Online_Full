@@ -12,6 +12,7 @@
 ;设置规则标志位
 ruleset=🏠 自定义1,https://raw.githubusercontent.com/qinggeng2015/ACL4SSR/main/Home.list,600
 ruleset=🏠 自定义2,https://raw.githubusercontent.com/qinggeng2015/ACL4SSR/main/Home2.list,600
+ruleset=✨ Gemini,https://raw.githubusercontent.com/qinggeng2015/ACL4SSR/main/Gemini.list,600
 ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
 ruleset=🎯 全球直连,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
 ruleset=🛑 广告拦截,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
@@ -56,6 +57,9 @@ custom_proxy_group=🏠 自定义1`select`[]DIRECT`[]🚀 节点选择`[]♻️ 
 custom_proxy_group=🏠 自定义2`select`[]🚀 节点选择`[]♻️ 自动选择`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=📲 电报消息`select`[]🚀 节点选择`[]♻️ 自动选择`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=💬 OpenAi`select`[]🚀 节点选择`[]♻️ 自动选择`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`[]🚀 手动切换`[]DIRECT
+custom_proxy_group=✨ Gemini`select`[]🔁 Gemini 自动切换`[]🇺🇲 美国节点`[]🇸🇬 狮城节点`[]🇯🇵 日本节点`[]🇰🇷 韩国节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🚀 手动切换
+; 按美国、狮城、新加坡、日本、韩国、香港、台湾的顺序筛选节点，避免缺少某地区时空组变成直连
+custom_proxy_group=🔁 Gemini 自动切换`fallback`(?i)(🇺🇸|🇺🇲|美国|美國|美区|美西|美东|美中|美[0-9]|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|(^|[^a-z])USA?([^a-z]|$)|United States)`(狮城|獅城)`(?i)(🇸🇬|新加坡|Singapore|(^|[^a-z])SG([^a-z]|$))`(?i)(🇯🇵|日本|川日|东京|東京|大阪|泉日|埼玉|沪日|深日|Japan|(^|[^a-z])JP([^a-z]|$))`(?i)(🇰🇷|韩国|韓國|韩[0-9]|首尔|首爾|Korea|(^|[^a-z])(KR|KOR)([^a-z]|$))`(?i)(🇭🇰|香港|港岛|港[0-9]|Hong ?Kong|(^|[^a-z])HK([^a-z]|$))`(?i)(🇹🇼|台湾|台灣|臺灣|台北|台[0-9]|新北|彰化|Taiwan|(^|[^a-z])TW([^a-z]|$))`[]REJECT`https://www.gstatic.com/generate_204`300
 custom_proxy_group=📹 油管视频`select`[]🚀 节点选择`[]♻️ 自动选择`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=🎥 奈飞视频`select`[]🎥 奈飞节点`[]🚀 节点选择`[]♻️ 自动选择`[]🇸🇬 狮城节点`[]🇭🇰 香港节点`[]🇨🇳 台湾节点`[]🇯🇵 日本节点`[]🇺🇲 美国节点`[]🇰🇷 韩国节点`[]🚀 手动切换`[]DIRECT
 custom_proxy_group=📺 巴哈姆特`select`[]🇨🇳 台湾节点`[]🚀 节点选择`[]🚀 手动切换`[]DIRECT

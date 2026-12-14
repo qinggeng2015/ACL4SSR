@@ -46,3 +46,23 @@ DOMAIN-SUFFIX,yarnpkg.com
 DOMAIN-SUFFIX,pnpm.io
 
 DOMAIN-SUFFIX,futunn.com
+
+# 嘉信理财 / Schwab Mobile、网页版及行情
+DOMAIN-SUFFIX,schwab.com
+DOMAIN-SUFFIX,schwabcdn.com
+DOMAIN-SUFFIX,schwabapi.com
+DOMAIN-SUFFIX,schwab.wallst.com
+
+# thinkorswim 桌面版、网页版及移动版
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,schwabcloud.com
+DOMAIN-SUFFIX,tos.mx
+
+# 嘉信理财地区站及相关服务
+DOMAIN-SUFFIX,schwab.com.hk
+DOMAIN-SUFFIX,schwab.com.sg
+DOMAIN-SUFFIX,schwab.co.uk
+DOMAIN-SUFFIX,schwabassetmanagement.com
+DOMAIN-SUFFIX,schwabplan.com
+DOMAIN-SUFFIX,aboutschwab.com
+DOMAIN-SUFFIX,tdameritrade.com
